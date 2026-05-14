@@ -1,0 +1,108 @@
+.mock-page {
+  min-height: 100vh;
+  background: #060d1a;
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(59,130,246,0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(96,165,250,0.1) 0%, transparent 50%);
+  font-family: 'Montserrat', sans-serif;
+  color: #ffffff;
+}
+
+.mock-page .container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 40px 20px;
+  position: relative;
+}
+
+/* Back button row — left aligned */
+.mock-top-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.mock-page .blob1 { background: #3b82f6 !important; }
+.mock-page .blob2 { background: #60a5fa !important; }
+
+.mock-page .header h1 {
+  background: linear-gradient(135deg, #60a5fa 0%, #ffffff 50%, #60a5fa 100%) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+}
+
+.mock-page .badge {
+  background: rgba(96,165,250,0.15) !important;
+  border: 1px solid rgba(96,165,250,0.3) !important;
+  color: #60a5fa !important;
+}
+
+.mock-page .card {
+  background: rgba(96,165,250,0.04) !important;
+  border-color: rgba(96,165,250,0.18) !important;
+}
+
+.mock-page .card:hover { border-color: rgba(96,165,250,0.35) !important; }
+
+.mock-page .card h2 {
+  background: linear-gradient(135deg, #60a5fa, #93c5fd) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+}
+
+.mock-page .back-btn {
+  border-color: rgba(96,165,250,0.3) !important;
+  color: #60a5fa !important;
+}
+.mock-page .back-btn:hover { background: rgba(96,165,250,0.1) !important; }
+
+.mock-page .analyze-btn {
+  background: linear-gradient(135deg, #1d4ed8, #3b82f6, #60a5fa) !important;
+  box-shadow: 0 4px 24px rgba(59,130,246,0.35) !important;
+  color: white !important;
+}
+.mock-page .analyze-btn:hover { box-shadow: 0 8px 32px rgba(59,130,246,0.5) !important; }
+
+.mock-page .progress-fill { background: linear-gradient(90deg, #3b82f6, #60a5fa) !important; }
+
+.mock-page .question-number { color: #60a5fa !important; }
+
+.mock-page .answer-box {
+  border-color: rgba(96,165,250,0.2) !important;
+  background: rgba(96,165,250,0.03) !important;
+}
+.mock-page .answer-box:focus { border-color: #60a5fa !important; }
+
+.mock-page .nav-btn {
+  border-color: rgba(96,165,250,0.3) !important;
+  color: #60a5fa !important;
+}
+.mock-page .nav-btn:hover { background: rgba(96,165,250,0.1) !important; }
+.mock-page .nav-btn.next {
+  background: linear-gradient(135deg, #1d4ed8, #3b82f6) !important;
+  color: white !important;
+  border: none !important;
+}
+.mock-page .nav-btn.finish {
+  background: linear-gradient(135deg, #f5c518, #f59e0b) !important;
+  color: #000 !important;
+  border: none !important;
+  font-weight: 700 !important;
+}
+
+.mock-page .active-q {
+  background: rgba(96,165,250,0.08) !important;
+  border-color: rgba(96,165,250,0.2) !important;
+}
+.mock-page .q-num { color: #60a5fa !important; }
+
+.mock-page .tab-title { color: #60a5fa !important; }
+.mock-page .tab-panel { border-color: rgba(96,165,250,0.18) !important; }
+
+.mock-page ::-webkit-scrollbar-track { background: #060d1a; }
+.mock-page ::-webkit-scrollbar-thumb { background: linear-gradient(#1d4ed8, #60a5fa); }

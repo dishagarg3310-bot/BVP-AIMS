@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap');
+
+/* ============================================
+   WRAPPER — saare styles sirf .internship-page
+   ke andar apply honge, baaki pages safe hain
+   ============================================ */
+
+.internship-page * {
+  box-sizing: border-box;
+}
+
+/* Background */
+.internship-page body,
+.internship-page .container::before {
+  background: #0f0e06;
+}
+
+.internship-page .container::before {
+  content: '';
+  position: fixed;
+  top: 0; left: 0;
+  width: 100vw; height: 100vh;
+  background: #0f0e06;
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(245,197,24,0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(245,158,11,0.1) 0%, transparent 50%);
+  z-index: -1;
+}
+
+/* Body background — sirf is page ke liye */
+.internship-page {
+  min-height: 100vh;
+  background: #0f0e06;
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(245,197,24,0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(245,158,11,0.1) 0%, transparent 50%);
+}
+
+/* Blobs */
+.internship-page .blob1 { background: #f5c518 !important; }
+.internship-page .blob2 { background: #f59e0b !important; }
+
+/* Header */
+.internship-page .header h1 {
+  background: linear-gradient(135deg, #f5c518 0%, #ffffff 50%, #f5c518 100%) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+}
+
+.internship-page .badge {
+  background: rgba(245,197,24,0.15) !important;
+  border: 1px solid rgba(245,197,24,0.3) !important;
+  color: #f5c518 !important;
+}
+
+/* Card */
+.internship-page .card {
+  background: rgba(245,197,24,0.04) !important;
+  border-color: rgba(245,197,24,0.18) !important;
+}
+
+.internship-page .card h2 {
+  background: linear-gradient(135deg, #f5c518, #f59e0b) !important;
+  background-clip: text !important;
+  -webkit-background-clip: text !important;
+  color: transparent !important;
+}
+
+/* Back Button */
+.internship-page .back-btn {
+  border-color: rgba(245,197,24,0.3) !important;
+  color: #f5c518 !important;
+}
+
+.internship-page .back-btn:hover {
+  background: rgba(245,197,24,0.1) !important;
+}
+
+/* Company Buttons */
+.internship-page .company-btn {
+  border-color: rgba(245,197,24,0.3) !important;
+  color: #9ca3af !important;
+}
+
+.internship-page .company-btn:hover {
+  border-color: #f5c518 !important;
+  color: #f5c518 !important;
+}
+
+.internship-page .company-btn.selected {
+  background: rgba(245,197,24,0.15) !important;
+  border-color: #f5c518 !important;
+  color: #f5c518 !important;
+}
+
+/* Upload Box */
+.internship-page .upload-box {
+  border-color: rgba(245,197,24,0.3) !important;
+  background: rgba(245,197,24,0.02) !important;
+}
+
+.internship-page .upload-box:hover {
+  border-color: #f5c518 !important;
+  background: rgba(245,197,24,0.06) !important;
+}
+
+.internship-page .upload-box label {
+  color: #f5c518 !important;
+}
+
+/* Analyze Button */
+.internship-page .analyze-btn {
+  background: linear-gradient(135deg, #b45309, #f5c518, #fbbf24) !important;
+  box-shadow: 0 4px 24px rgba(245,197,24,0.35) !important;
+  color: #000 !important;
+}
+
+.internship-page .analyze-btn:hover {
+  box-shadow: 0 8px 32px rgba(245,197,24,0.5) !important;
+}
+
+/* Match Cards */
+.internship-page .match-1 {
+  border-color: rgba(245,197,24,0.5) !important;
+  background: rgba(245,197,24,0.05) !important;
+}
+
+.internship-page .match-rank { color: #f5c518 !important; }
+.internship-page .match-company { color: #ffffff !important; }
+.internship-page .match-icon { color: #f5c518 !important; }
+
+/* Scrollbar */
+.internship-page ::-webkit-scrollbar-track { background: #0f0e06 !important; }
+.internship-page ::-webkit-scrollbar-thumb {
+  background: linear-gradient(#b45309, #f5c518) !important;
+}

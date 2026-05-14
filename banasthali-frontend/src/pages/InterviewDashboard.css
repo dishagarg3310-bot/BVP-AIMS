@@ -1,0 +1,219 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap');
+
+.id-container {
+  min-height: 100vh;
+  background: #060d1a;
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(59,130,246,0.12) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(96,165,250,0.08) 0%, transparent 50%);
+  font-family: 'Montserrat', sans-serif;
+  color: #ffffff;
+  padding: 0 20px 60px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Blobs */
+.id-blob {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.1;
+  z-index: 0;
+  pointer-events: none;
+}
+.id-blob1 {
+  width: 500px; height: 500px;
+  background: #3b82f6;
+  top: -100px; left: -150px;
+  animation: idFloat 8s ease-in-out infinite;
+}
+.id-blob2 {
+  width: 400px; height: 400px;
+  background: #60a5fa;
+  bottom: -100px; right: -100px;
+  animation: idFloat 10s ease-in-out infinite reverse;
+}
+@keyframes idFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(30px); }
+}
+
+/* ── Header — Resume Dashboard jaisa ── */
+.id-header {
+  text-align: center;
+  margin-bottom: 28px;
+  padding-top: 50px;
+  position: relative;
+  z-index: 1;
+}
+
+.id-badge {
+  display: inline-block;
+  background: rgba(96,165,250,0.15);
+  border: 1px solid rgba(96,165,250,0.3);
+  color: #60a5fa;
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.id-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #60a5fa 0%, #ffffff 50%, #60a5fa 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.id-subtitle {
+  color: #6b7280;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* ── Back Button Row — left aligned ── */
+.id-btn-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 32px;
+  position: relative;
+  z-index: 1;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.id-back-btn {
+  background: transparent;
+  border: 1px solid rgba(96,165,250,0.3);
+  color: #60a5fa;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.id-back-btn:hover {
+  background: rgba(96,165,250,0.1);
+}
+
+/* Info Row */
+.id-info-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  max-width: 900px;
+  margin: 0 auto 32px;
+  position: relative;
+  z-index: 1;
+}
+
+.id-info-card {
+  background: rgba(96,165,250,0.05);
+  border: 1px solid rgba(96,165,250,0.15);
+  border-radius: 12px;
+  padding: 16px;
+  text-align: center;
+  transition: all 0.3s;
+}
+.id-info-card:hover {
+  border-color: rgba(96,165,250,0.35);
+  transform: translateY(-2px);
+}
+
+.id-info-icon { font-size: 1.5rem; margin-bottom: 8px; }
+.id-info-label { font-size: 0.88rem; font-weight: 700; color: #60a5fa; margin-bottom: 4px; }
+.id-info-desc { font-size: 0.72rem; color: #6b7280; }
+
+/* Section Title */
+.id-section-title {
+  text-align: center;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #6b7280;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+/* Company Grid */
+.id-company-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+  max-width: 900px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.id-company-card {
+  background: rgba(96,165,250,0.05);
+  border: 1px solid rgba(96,165,250,0.2);
+  border-radius: 16px;
+  padding: 24px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.id-company-card:hover {
+  background: rgba(96,165,250,0.1);
+  border-color: rgba(96,165,250,0.5);
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(59,130,246,0.15);
+}
+
+.id-card-icon { font-size: 2.5rem; margin-bottom: 12px; }
+
+.id-card-name {
+  font-size: 1.2rem;
+  font-weight: 800;
+  color: #60a5fa;
+  margin-bottom: 8px;
+}
+
+.id-card-desc {
+  font-size: 0.75rem;
+  color: #6b7280;
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+.id-card-questions {
+  font-size: 0.72rem;
+  color: #3b82f6;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+  background: rgba(59,130,246,0.1);
+  padding: 4px 12px;
+  border-radius: 50px;
+  display: inline-block;
+}
+
+.id-card-btn {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #60a5fa;
+  transition: transform 0.3s;
+}
+
+.id-company-card:hover .id-card-btn {
+  transform: translateX(6px);
+}

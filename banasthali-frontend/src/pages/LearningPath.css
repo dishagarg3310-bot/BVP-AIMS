@@ -1,0 +1,275 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap');
+
+* { box-sizing: border-box; }
+
+.lp-container {
+  min-height: 100vh;
+  background: #0a0614;
+  background-image:
+    radial-gradient(ellipse at 20% 50%, rgba(168,85,247,0.15) 0%, transparent 50%),
+    radial-gradient(ellipse at 80% 20%, rgba(139,92,246,0.1) 0%, transparent 50%);
+  font-family: 'Montserrat', sans-serif;
+  color: #ffffff;
+  padding: 0 20px 60px;
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* Blobs */
+.lp-blob {
+  position: fixed;
+  border-radius: 50%;
+  filter: blur(80px);
+  opacity: 0.1;
+  z-index: 0;
+  pointer-events: none;
+}
+.lp-blob1 {
+  width: 500px; height: 500px;
+  background: #a855f7;
+  top: -100px; left: -150px;
+  animation: lpFloat 8s ease-in-out infinite;
+}
+.lp-blob2 {
+  width: 400px; height: 400px;
+  background: #8b5cf6;
+  bottom: -100px; right: -100px;
+  animation: lpFloat 10s ease-in-out infinite reverse;
+}
+@keyframes lpFloat {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(30px); }
+}
+
+/* ── Header — Resume Dashboard jaisa ── */
+.lp-header {
+  text-align: center;
+  margin-bottom: 28px;
+  padding-top: 50px;
+  position: relative;
+  z-index: 1;
+}
+
+.lp-badge {
+  display: inline-block;
+  background: rgba(168,85,247,0.15);
+  border: 1px solid rgba(168,85,247,0.3);
+  color: #a855f7;
+  padding: 6px 18px;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.lp-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, #a855f7 0%, #ffffff 50%, #a855f7 100%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.lp-subtitle {
+  color: #6b7280;
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+/* ── Back Button Row — left aligned ── */
+.lp-btn-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 28px;
+  position: relative;
+  z-index: 1;
+  max-width: 700px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.lp-back-btn {
+  background: transparent;
+  border: 1px solid rgba(168,85,247,0.3);
+  color: #a855f7;
+  padding: 10px 20px;
+  border-radius: 50px;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.lp-back-btn:hover { background: rgba(168,85,247,0.1); }
+
+/* Company Row */
+.lp-company-row {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 36px;
+  position: relative;
+  z-index: 1;
+}
+
+.lp-company-btn {
+  padding: 8px 20px;
+  border-radius: 50px;
+  border: 1px solid rgba(168,85,247,0.25);
+  background: transparent;
+  color: #6b7280;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.82rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+.lp-company-btn:hover { border-color: #a855f7; color: #a855f7; }
+.lp-selected {
+  background: rgba(168,85,247,0.15) !important;
+  border-color: #a855f7 !important;
+  color: #a855f7 !important;
+}
+
+/* Roadmap */
+.lp-roadmap {
+  max-width: 700px;
+  margin: 0 auto;
+  position: relative;
+  z-index: 1;
+}
+
+.lp-roadmap-title {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #6b7280;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+/* Week Card */
+.lp-week-card {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 8px;
+}
+
+.lp-week-left {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  flex-shrink: 0;
+}
+
+.lp-week-num {
+  width: 36px;
+  height: 36px;
+  background: linear-gradient(135deg, #7c3aed, #a855f7);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: white;
+  flex-shrink: 0;
+  box-shadow: 0 0 12px rgba(168,85,247,0.3);
+}
+
+.lp-week-line {
+  width: 2px;
+  flex: 1;
+  background: linear-gradient(rgba(168,85,247,0.3), rgba(168,85,247,0.05));
+  margin: 4px 0;
+  min-height: 20px;
+}
+
+.lp-week-content {
+  background: rgba(168,85,247,0.05);
+  border: 1px solid rgba(168,85,247,0.15);
+  border-radius: 14px;
+  padding: 18px 20px;
+  flex: 1;
+  margin-bottom: 8px;
+  transition: all 0.3s;
+}
+
+.lp-week-content:hover {
+  border-color: rgba(168,85,247,0.35);
+  background: rgba(168,85,247,0.08);
+  transform: translateX(4px);
+}
+
+.lp-week-label {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #a855f7;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  margin-bottom: 6px;
+}
+
+.lp-week-topic {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #e2e8f0;
+  margin-bottom: 10px;
+}
+
+.lp-week-why {
+  font-size: 0.78rem;
+  color: #9ca3af;
+  margin-bottom: 8px;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.5;
+}
+
+.lp-why-tag {
+  background: rgba(168,85,247,0.15);
+  color: #a855f7;
+  border: 1px solid rgba(168,85,247,0.3);
+  padding: 1px 8px;
+  border-radius: 50px;
+  font-size: 0.65rem;
+  font-weight: 700;
+  letter-spacing: 1px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.lp-week-resource {
+  font-size: 0.78rem;
+  color: #6b7280;
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  line-height: 1.5;
+}
+
+.lp-res-tag {
+  font-weight: 600;
+  color: #9ca3af;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: #0a0614; }
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(#7c3aed, #a855f7);
+  border-radius: 10px;
+}
